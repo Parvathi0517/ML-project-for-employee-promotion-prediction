@@ -1,0 +1,12 @@
+﻿
+emp_id,dept,education,gender,trainings_no,age,prev_yr_rating,length_of_service,KPIs_met_more_than_80,promoted
+1,Sales,Masters,M,3,35,4,8,1,1
+2,HR,Bachelors,F,1,28,3,5,0,0
+3,IT,Masters,M,4,40,5,10,1,1
+4,Finance,Bachelors,F,2,31,2,6,0,0
+5,IT,Masters,M,3,29,3,7,1,1
+6,Sales,Bachelors,M,1,26,2,3,0,0
+7,Finance,Masters,F,5,42,4,12,1,1
+8,HR,Masters,F,2,33,3,5,0,0
+9,IT,Bachelors,M,3,36,4,9,1,1
+10,Sales,Masters,M,2,30,3,6,0,0
